@@ -1,0 +1,19 @@
+.navbar {
+    padding: 20px 0;
+  }
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 24px;
+  }
+  .nav-link {
+    color: #000 !important;
+    font-weight: 500;
+    margin: 0 10px;
+  }
+  .quote-btn {
+    border: 1px solid #000;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-weight: 500;
+    background: transparent;
+  }
